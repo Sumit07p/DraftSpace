@@ -1,0 +1,17 @@
+{
+  "name": "Draftspace — 3D Home Interior Designer",
+  "short_name": "Draftspace",
+  "description": "Design custom home interiors in 2D and 3D directly in your browser. Offline-ready with no account required.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F7F6",
+  "theme_color": "#2457A7",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
